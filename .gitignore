@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Qoder review output (in case --out-dir is pointed inside the repo)
+qoder-*-review.*/
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors / IDEs
+*.swp
+.idea/
+.vscode/
